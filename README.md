@@ -34,6 +34,30 @@ Ich arbeite oft mit meinem Kumpel **Kecks** zusammen. Schau bei ihm vorbei:
 
 </div>
 
+## 💡 LED Studio by Kecks
+
+Ein Webserver für ein Bluetooth LED Display, das als Türschild dient. Gebaut von **Kecks**, ich bin Teil davon.
+
+<div align="center">
+
+<a href="https://github.com/KecksKruemmel/led-studio"><img src="https://github-readme-stats.vercel.app/api/pin/?username=KecksKruemmel&repo=led-studio&theme=tokyonight&hide_border=true" alt="LED Studio von KecksKruemmel"/></a>
+
+</div>
+
+## 🐍 Meine Contributions
+
+Die Schlange frisst meine Commits.
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lucas11254/Lucas11254/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Lucas11254/Lucas11254/output/github-snake.svg" />
+  <img alt="Animierte Schlange, die meine Contribution Grafik auffrisst" src="https://raw.githubusercontent.com/Lucas11254/Lucas11254/output/github-snake.svg" />
+</picture>
+
+</div>
+
 ## 📊 Stats
 
 <div align="center">
