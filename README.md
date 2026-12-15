@@ -36,7 +36,7 @@ Ich arbeite oft mit meinem Kumpel **Kecks** zusammen. Schau bei ihm vorbei:
 
 ## 💡 LED Studio by Kecks
 
-Ein Webserver für ein Bluetooth LED Display, das als Türschild dient. Gebaut von **Kecks**, ich bin Teil davon.
+Ein Webserver für ein Bluetooth LED Display, das als Türschild dient. Gebaut von **Kecks**, ich benutze es.
 
 <div align="center">
 
