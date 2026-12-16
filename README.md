@@ -1,26 +1,26 @@
-<img src="header.svg" width="100%" alt="Moin, Lucas"/>
+<img src="header.svg" width="100%" alt="Moin, Lucas. Lucas_hier, aber ihr könnt mich einfach Lucas nennen"/>
 
 <div align="center">
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=2997FF&center=true&vCenter=true&width=640&lines=Hi%2C+ich+bin+Lucas+%F0%9F%91%8B;Radio+Moderator+bei+Team+Gr%C3%BCn+%F0%9F%9F%A2;Mod+bei+Sword+Duels+%E2%9A%94%EF%B8%8F;Manager+im+Kecks+Network+%E2%9D%A4%EF%B8%8F;Sr.+Mod+bei+Mythoria+Blocks+%E2%9B%8F%EF%B8%8F)](https://github.com/Lucas11254)
 
-![Team Gr%C3%BCn](https://img.shields.io/badge/Team_Gr%C3%BCn-Radio_Moderator-0F27A0?style=for-the-badge&labelColor=070D1F&logo=spotify&logoColor=white)
-![Sword Duels](https://img.shields.io/badge/Sword_Duels-Mod-0F27A0?style=for-the-badge&labelColor=070D1F&logo=minecraft&logoColor=white)
-![Kecks Network](https://img.shields.io/badge/Kecks_Network-Manager-0F27A0?style=for-the-badge&labelColor=070D1F&logo=minecraft&logoColor=white)
-![Mythoria Blocks](https://img.shields.io/badge/Mythoria_Blocks-Sr._Mod-0F27A0?style=for-the-badge&labelColor=070D1F&logo=minecraft&logoColor=white)
+<a href="https://xn--teamgrn-s2a.de"><img src="tile-gruen.svg" width="24%" alt="Team Grün: Radio Moderator"/></a>
+<a href="https://discord.gg/F486CBzCzc"><img src="tile-swordduels.svg" width="24%" alt="Sword Duels: Mod"/></a>
+<a href="https://discord.gg/75PKEGt2P2"><img src="tile-kecks.svg" width="24%" alt="Kecks Network: Manager"/></a>
+<a href="https://mythoriablocks.de"><img src="tile-mythoria.svg" width="24%" alt="Mythoria Blocks: Sr. Mod"/></a>
 
 </div>
 
 ## 👋 Über mich
 
-Ich bin **Lucas_hier**, du kannst mich einfach **Lucas** nennen. Ich moderiere und manage Communities und Minecraft Server.
+Ich bin **Lucas_hier**, aber ihr könnt mich einfach **Lucas** nennen. Ich moderiere und manage Communities und Minecraft Server.
 
 | | Rolle | Wo |
 |---|---|---|
-| 🟢 | Radio Moderator | **Team Grün** |
-| ⚔️ | Mod | **Sword Duels** |
-| ❤️ | Manager | **Kecks Network** |
-| ⛏️ | Sr. Mod | **Mythoria Blocks** |
+| 🟢 | Radio Moderator | [**Team Grün**](https://xn--teamgrn-s2a.de) |
+| ⚔️ | Mod | [**Sword Duels**](https://discord.gg/F486CBzCzc) |
+| ❤️ | Manager | [**Kecks Network**](https://discord.gg/75PKEGt2P2) |
+| ⛏️ | Sr. Mod | [**Mythoria Blocks**](https://mythoriablocks.de) |
 
 ## 🤝 Teamwork
 
