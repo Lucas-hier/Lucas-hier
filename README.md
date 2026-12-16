@@ -28,13 +28,18 @@ Ich bin **Lucas_hier**, aber ihr könnt mich einfach **Lucas** nennen. Ich moder
 
 ## 🚀 Projekte
 
-### Kalender
-
-Lokaler Kalender mit Notizen, Einkaufsliste, To-do und eigenem Server mit Login.
-
 <div align="center">
 
-[![Kalender](https://img.shields.io/badge/GitHub-kalender-0F27A0?style=for-the-badge&labelColor=070D1F&logo=github&logoColor=white)](https://github.com/Lucas-hier/kalender)
+### 📅 Kalender
+
+<a href="https://github.com/Lucas-hier/kalender"><img src="./projekt-kalender.png" width="720" alt="Screenshot der Kalender App mit Übersicht, Uhr und Karten"></a>
+
+Termine, Notizen, Einkaufsliste und To-do an einem Ort.<br>
+Läuft offline im Browser oder auf deinem eigenen Server mit Login, Admin-Seite und Themes.
+
+<img src="https://img.shields.io/badge/HTML-0F27A0?style=flat-square&labelColor=070D1F" alt="HTML"> <img src="https://img.shields.io/badge/JavaScript-0F27A0?style=flat-square&labelColor=070D1F" alt="JavaScript"> <img src="https://img.shields.io/badge/Python-0F27A0?style=flat-square&labelColor=070D1F" alt="Python"> <img src="https://img.shields.io/badge/SQLite-0F27A0?style=flat-square&labelColor=070D1F" alt="SQLite">
+
+[![Zum Projekt](https://img.shields.io/badge/Zum_Projekt-kalender-2997FF?style=for-the-badge&labelColor=070D1F&logo=github&logoColor=white)](https://github.com/Lucas-hier/kalender)
 
 </div>
 
