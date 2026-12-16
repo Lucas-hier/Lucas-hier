@@ -1,4 +1,4 @@
-<img src="header.svg" width="100%" alt="Moin, Lucas. Lucas_hier, aber ihr könnt mich einfach Lucas nennen"/>
+<img src="header.svg" width="100%" alt="Lucas_hier, aber ihr könnt mich einfach Lucas nennen"/>
 
 <div align="center">
 
