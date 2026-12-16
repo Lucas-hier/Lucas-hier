@@ -1,13 +1,13 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=gradient&customColorList=12,20,24&text=Lucas_hier&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Nenn%20mich%20einfach%20Lucas&descSize=22&descAlignY=60" width="100%" alt="Banner: Lucas_hier"/>
+<img src="header.svg" width="100%" alt="Moin, Lucas"/>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=22C55E&center=true&vCenter=true&width=640&lines=Hi%2C+ich+bin+Lucas+%F0%9F%91%8B;Radio+Moderator+bei+Team+Gr%C3%BCn+%F0%9F%9F%A2;Mod+bei+Sword+Duels+%E2%9A%94%EF%B8%8F;Manager+im+Kecks+Network+%E2%9D%A4%EF%B8%8F;Sr.+Mod+bei+Mythoria+Blocks+%E2%9B%8F%EF%B8%8F)](https://github.com/Lucas11254)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=2997FF&center=true&vCenter=true&width=640&lines=Hi%2C+ich+bin+Lucas+%F0%9F%91%8B;Radio+Moderator+bei+Team+Gr%C3%BCn+%F0%9F%9F%A2;Mod+bei+Sword+Duels+%E2%9A%94%EF%B8%8F;Manager+im+Kecks+Network+%E2%9D%A4%EF%B8%8F;Sr.+Mod+bei+Mythoria+Blocks+%E2%9B%8F%EF%B8%8F)](https://github.com/Lucas11254)
 
-![Team Gr%C3%BCn](https://img.shields.io/badge/Team_Gr%C3%BCn-Radio_Moderator-22C55E?style=for-the-badge&logo=spotify&logoColor=white)
-![Sword Duels](https://img.shields.io/badge/Sword_Duels-Mod-EF4444?style=for-the-badge&logo=minecraft&logoColor=white)
-![Kecks Network](https://img.shields.io/badge/Kecks_Network-Manager-F59E0B?style=for-the-badge&logo=minecraft&logoColor=white)
-![Mythoria Blocks](https://img.shields.io/badge/Mythoria_Blocks-Sr._Mod-8B5CF6?style=for-the-badge&logo=minecraft&logoColor=white)
+![Team Gr%C3%BCn](https://img.shields.io/badge/Team_Gr%C3%BCn-Radio_Moderator-0F27A0?style=for-the-badge&labelColor=070D1F&logo=spotify&logoColor=white)
+![Sword Duels](https://img.shields.io/badge/Sword_Duels-Mod-0F27A0?style=for-the-badge&labelColor=070D1F&logo=minecraft&logoColor=white)
+![Kecks Network](https://img.shields.io/badge/Kecks_Network-Manager-0F27A0?style=for-the-badge&labelColor=070D1F&logo=minecraft&logoColor=white)
+![Mythoria Blocks](https://img.shields.io/badge/Mythoria_Blocks-Sr._Mod-0F27A0?style=for-the-badge&labelColor=070D1F&logo=minecraft&logoColor=white)
 
 </div>
 
@@ -28,7 +28,7 @@ Ich arbeite oft mit meinem Kumpel **Kecks** zusammen. Schau bei ihm vorbei:
 
 <div align="center">
 
-[![KecksKruemmel](https://img.shields.io/badge/GitHub-KecksKruemmel-F59E0B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KecksKruemmel)
+[![KecksKruemmel](https://img.shields.io/badge/GitHub-KecksKruemmel-0F27A0?style=for-the-badge&labelColor=070D1F&logo=github&logoColor=white)](https://github.com/KecksKruemmel)
 
 <a href="https://github.com/KecksKruemmel"><img src="https://github.com/KecksKruemmel.png?size=120" width="120" height="120" alt="Avatar von KecksKruemmel" style="border-radius:50%"/></a>
 
@@ -40,7 +40,7 @@ Ein Webserver für ein Bluetooth LED Display, das als Türschild dient. Gebaut v
 
 <div align="center">
 
-<a href="https://github.com/KecksKruemmel/led-studio"><img src="https://github-readme-stats.vercel.app/api/pin/?username=KecksKruemmel&repo=led-studio&theme=tokyonight&hide_border=true" alt="LED Studio von KecksKruemmel"/></a>
+<a href="https://github.com/KecksKruemmel/led-studio"><img src="https://github-readme-stats.vercel.app/api/pin/?username=KecksKruemmel&repo=led-studio&bg_color=070d1f&title_color=2997ff&text_color=c9d6ee&icon_color=2997ff&hide_border=true" alt="LED Studio von KecksKruemmel"/></a>
 
 </div>
 
@@ -62,11 +62,9 @@ Die Schlange frisst meine Commits.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Lucas11254&show_icons=true&theme=tokyonight&hide_border=true" height="160" alt="GitHub Stats"/>
-<img src="https://streak-stats.demolab.com?user=Lucas11254&theme=tokyonight&hide_border=true" height="160" alt="GitHub Streak"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Lucas11254&show_icons=true&bg_color=070d1f&title_color=2997ff&text_color=c9d6ee&icon_color=2997ff&hide_border=true" height="160" alt="GitHub Stats"/>
+<img src="https://streak-stats.demolab.com?user=Lucas11254&background=070d1f&ring=2997ff&fire=2997ff&currStreakLabel=2997ff&sideLabels=c9d6ee&sideNums=ffffff&currStreakNum=ffffff&dates=7f93b8&hide_border=true" height="160" alt="GitHub Streak"/>
 
-<img src="https://komarev.com/ghpvc/?username=Lucas11254&label=Profil-Aufrufe&color=22c55e&style=for-the-badge" alt="Profil-Aufrufe"/>
+<img src="https://komarev.com/ghpvc/?username=Lucas11254&label=Profil-Aufrufe&color=2997ff&style=for-the-badge" alt="Profil-Aufrufe"/>
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=gradient&customColorList=12,20,24&section=footer" width="100%" alt=""/>
