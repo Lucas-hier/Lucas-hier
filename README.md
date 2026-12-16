@@ -26,6 +26,18 @@ Ich bin **Lucas_hier**, aber ihr könnt mich einfach **Lucas** nennen. Ich moder
 
 </div>
 
+## 🚀 Projekte
+
+### Kalender
+
+Lokaler Kalender mit Notizen, Einkaufsliste, To-do und eigenem Server mit Login.
+
+<div align="center">
+
+[![Kalender](https://img.shields.io/badge/GitHub-kalender-0F27A0?style=for-the-badge&labelColor=070D1F&logo=github&logoColor=white)](https://github.com/Lucas-hier/kalender)
+
+</div>
+
 ## 🤝 Teamwork
 
 Ich arbeite oft mit meinem Kumpel **Kecks** zusammen. Schau bei ihm vorbei:
