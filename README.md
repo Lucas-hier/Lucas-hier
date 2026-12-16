@@ -16,7 +16,14 @@
 Ich bin **Lucas_hier**, aber ihr könnt mich einfach **Lucas** nennen. Ich moderiere und manage Communities und Minecraft Server.
 
 <div align="center">
-  <img src="./tabelle.svg" width="640" alt="Radio Moderator bei Team Grün, Mod bei Sword Duels, Manager bei Kecks Network, Sr. Mod bei Mythoria Blocks">
+
+### 🏆 Meine Rollen
+
+<a href="https://xn--teamgrn-s2a.de"><img src="./rolle-radio.svg" width="640" alt="Radio Moderator bei Team Grün"></a><br>
+<a href="https://discord.gg/F486CBzCzc"><img src="./rolle-swordduels.svg" width="640" alt="Mod bei Sword Duels"></a><br>
+<a href="https://discord.gg/75PKEGt2P2"><img src="./rolle-kecks.svg" width="640" alt="Manager bei Kecks Network"></a><br>
+<a href="https://mythoriablocks.de"><img src="./rolle-mythoria.svg" width="640" alt="Sr. Mod bei Mythoria Blocks"></a><br>
+
 </div>
 
 ## 🤝 Teamwork
