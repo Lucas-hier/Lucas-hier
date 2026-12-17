@@ -2,12 +2,8 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=2997FF&center=true&vCenter=true&width=640&lines=Hi%2C+ich+bin+Lucas+%F0%9F%91%8B;Radio+Moderator+bei+Team+Gr%C3%BCn+%F0%9F%9F%A2;Mod+bei+Sword+Duels+%E2%9A%94%EF%B8%8F;Manager+im+Kecks+Network+%E2%9D%A4%EF%B8%8F;Sr.+Supporter+bei+Mythoria+Blocks+%E2%9B%8F%EF%B8%8F)](https://github.com/Lucas11254)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=2997FF&center=true&vCenter=true&width=640&lines=Hi%2C+ich+bin+Lucas+%F0%9F%91%8B;Radio+Moderator+bei+Team+Gr%C3%BCn+%F0%9F%9F%A2;Mod+bei+Sword+Duels+%E2%9A%94%EF%B8%8F;Manager+im+Kecks+Network+%E2%9D%A4%EF%B8%8F;Sr.+Supporter+bei+Mythoria+Blocks+%E2%9B%8F%EF%B8%8F)](https://github.com/Lucas-hier)
 
-[![Team Grün: Radio Moderator](https://img.shields.io/badge/Team_Gr%C3%BCn-Radio_Moderator-0F27A0?style=for-the-badge&labelColor=070D1F&logo=spotify&logoColor=white)](https://xn--teamgrn-s2a.de)
-[![Sword Duels: Mod](https://img.shields.io/badge/Sword_Duels-Mod-0F27A0?style=for-the-badge&labelColor=070D1F&logo=minecraft&logoColor=white)](https://discord.gg/F486CBzCzc)
-[![Kecks Network: Manager](https://img.shields.io/badge/Kecks_Network-Manager-0F27A0?style=for-the-badge&labelColor=070D1F&logo=minecraft&logoColor=white)](https://discord.gg/75PKEGt2P2)
-[![Mythoria Blocks: Sr. Supporter](https://img.shields.io/badge/Mythoria_Blocks-Sr._Supporter-0F27A0?style=for-the-badge&labelColor=070D1F&logo=minecraft&logoColor=white)](https://mythoriablocks.de)
 
 </div>
 
@@ -72,9 +68,9 @@ Die Schlange frisst meine Commits.
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lucas11254/Lucas11254/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Lucas11254/Lucas11254/output/github-snake.svg" />
-  <img alt="Animierte Schlange, die meine Contribution Grafik auffrisst" src="https://raw.githubusercontent.com/Lucas11254/Lucas11254/output/github-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lucas-hier/Lucas-hier/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Lucas-hier/Lucas-hier/output/github-snake.svg" />
+  <img alt="Animierte Schlange, die meine Contribution Grafik auffrisst" src="https://raw.githubusercontent.com/Lucas-hier/Lucas-hier/output/github-snake.svg" />
 </picture>
 
 </div>
@@ -83,9 +79,9 @@ Die Schlange frisst meine Commits.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Lucas11254&show_icons=true&bg_color=070d1f&title_color=2997ff&text_color=c9d6ee&icon_color=2997ff&hide_border=true" height="160" alt="GitHub Stats"/>
-<img src="https://streak-stats.demolab.com?user=Lucas11254&background=070d1f&ring=2997ff&fire=2997ff&currStreakLabel=2997ff&sideLabels=c9d6ee&sideNums=ffffff&currStreakNum=ffffff&dates=7f93b8&hide_border=true" height="160" alt="GitHub Streak"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Lucas-hier&show_icons=true&bg_color=070d1f&title_color=2997ff&text_color=c9d6ee&icon_color=2997ff&hide_border=true" height="160" alt="GitHub Stats"/>
+<img src="https://streak-stats.demolab.com?user=Lucas-hier&background=070d1f&ring=2997ff&fire=2997ff&currStreakLabel=2997ff&sideLabels=c9d6ee&sideNums=ffffff&currStreakNum=ffffff&dates=7f93b8&hide_border=true" height="160" alt="GitHub Streak"/>
 
-<img src="https://komarev.com/ghpvc/?username=Lucas11254&label=Profil-Aufrufe&color=2997ff&style=for-the-badge" alt="Profil-Aufrufe"/>
+<img src="https://komarev.com/ghpvc/?username=Lucas-hier&label=Profil-Aufrufe&color=2997ff&style=for-the-badge" alt="Profil-Aufrufe"/>
 
 </div>
