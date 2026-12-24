@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=2997FF&center=true&vCenter=true&width=640&lines=Hi%2C+ich+bin+Lucas+%F0%9F%91%8B;Radio+Moderator+bei+Team+Gr%C3%BCn+%F0%9F%9F%A2;Mod+bei+Sword+Duels+%E2%9A%94%EF%B8%8F;Manager+im+Kecks+Network+%E2%9D%A4%EF%B8%8F;Sr.+Supporter+bei+Mythoria+Blocks+%E2%9B%8F%EF%B8%8F)](https://github.com/Lucas-hier)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=2997FF&center=true&vCenter=true&width=640&lines=Hi%2C+ich+bin+Lucas+%F0%9F%91%8B;Mod+bei+Sword+Duels+%E2%9A%94%EF%B8%8F;Manager+im+Kecks+Network+%E2%9D%A4%EF%B8%8F;Sr.+Supporter+bei+Mythoria+%28Team+Pause%29+%E2%9B%8F%EF%B8%8F)](https://github.com/Lucas-hier)
 
 
 </div>
@@ -15,10 +15,9 @@ Ich bin **Lucas_hier**, aber ihr könnt mich einfach **Lucas** nennen. Ich moder
 
 ### 🏆 Meine Rollen
 
-<a href="https://xn--teamgrn-s2a.de"><img src="./rolle-radio.svg" width="640" alt="Radio Moderator bei Team Grün"></a><br>
 <a href="https://discord.gg/F486CBzCzc"><img src="./rolle-swordduels.svg" width="640" alt="Mod bei Sword Duels"></a><br>
 <a href="https://discord.gg/75PKEGt2P2"><img src="./rolle-kecks.svg" width="640" alt="Manager bei Kecks Network"></a><br>
-<a href="https://mythoriablocks.de"><img src="./rolle-mythoria.svg" width="640" alt="Sr. Supporter bei Mythoria Blocks"></a><br>
+<a href="https://mythoriablocks.de"><img src="./rolle-mythoria.svg" width="640" alt="Sr. Supporter bei Mythoria Blocks (Team Pause)"></a><br>
 
 </div>
 
